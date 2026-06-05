@@ -1,11 +1,13 @@
-import { Text, View } from "react-native";
+import { Link, Text, View } from "../tw";
 
 export default function Index() {
   return (
-    <View className=" flex-1 items-center justify-start p-4">
-      <Text className="text-lime-800">
-        Edit app/index.tsx to edit this screen man.
-      </Text>
+    <View className="flex-1 items-center justify-center gap-4 p-4">
+      <Text className="heading-1  color-brand-green">Muolingo</Text>
+
+      <Link href="/onboarding" className="heading-6 text-primary">
+        Open onboarding
+      </Link>
     </View>
   );
 }
