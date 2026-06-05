@@ -46,7 +46,7 @@ export default function Onboarding() {
         <View className="flex-row items-center justify-center gap-2 pt-2">
           <Image
             source={mascotLogo}
-            style={{ width: 36, height: 36 }}
+            className="h-9 w-9"
             contentFit="contain"
           />
           <Text className="heading-2 text-foreground">muolingo</Text>
@@ -70,7 +70,7 @@ export default function Onboarding() {
           <View className="relative h-80 w-80">
             <Image
               source={mascotWelcome}
-              style={{ width: "100%", height: "100%" }}
+              className="h-full w-full"
               contentFit="contain"
             />
 
@@ -105,7 +105,7 @@ export default function Onboarding() {
 
         {/* Get Started button */}
         <Pressable
-          onPress={() => router.push("/")}
+          onPress={() => router.push("/sign-up")}
           className="mb-2 items-center justify-center rounded-3xl bg-primary px-6 py-5 active:opacity-90"
         >
           <Text className="heading-4 text-white">Get Started</Text>
